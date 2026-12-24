@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "twoworlds",
+  "version": "1.0.1",
+  "name": "Two Worlds",
+  "description": "Два мира с раздельным инвентарём",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "ru.twoworlds.TwoWorlds"
+    ]
+  },
+  "mixins": [
+    "twoworlds.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
